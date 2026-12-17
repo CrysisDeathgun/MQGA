@@ -8,11 +8,9 @@
 
 您可以通过修改项目中的 `config.yml` 配置文件，自由选择需要集成的模块或指定 QQ 版本。
 
-该仓库默认打包最新版 QQ，并集成以下模块：
+该分支默认打包最新版 QQ，并集成以下模块：
 
-- [QAuxiliary](https://github.com/cinit/QAuxiliary)
-- [XAutoDaily](https://github.com/LuckyPray/XAutoDaily)
-- [TSBattery](https://github.com/fankes/TSBattery)
+- [QAuxiliary](https://github.com/cinit/QAuxiliary
 
 （如果发现有更多好玩好用的模块，欢迎[提交 Issue 推荐给我们](https://github.com/Hakuin123/MQGA/issues/new)）
 
